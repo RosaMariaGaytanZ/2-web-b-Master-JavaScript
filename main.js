@@ -58,3 +58,8 @@ let id = Symbol ('id');
 console.log('Tipo de dato symbol:');
 console.log(id);
 console.log(typeof id);
+
+/* Se pone ; al final de cadaa linea de codigo por buenas practicas para evitar errores */ 
+
+let a ='pera';
+let fruta = 'Mango'; //Usar nombres descritivos para las variables 
